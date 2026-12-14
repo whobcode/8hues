@@ -4,6 +4,12 @@ Every change members can see, newest first. Dates are when it went live.
 
 ---
 
+## December 2026
+
+**14 December — If you have Plus for life, your Plus card now says so, with no end date and nothing to pay.**
+
+---
+
 ## November 2026
 
 **22 November — Plus no longer promises an ad-free map.** Plus still hides the ads we haven't sold, but an advertiser can now pay to reach Plus members, so a sponsored card may appear. You will never be shown an ad selling you Plus when you already have it.
