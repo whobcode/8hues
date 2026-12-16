@@ -6,6 +6,8 @@ Every change members can see, newest first. Dates are when it went live.
 
 ## December 2026
 
+**16 December — Your own link.** Your profile now lives at 8hues.com/@yourname, and "Copy my link" on your profile shares it. Only members can open it, and only 8hues Plus members see past your name, so it's safe to put anywhere. If you change your username, your old name is kept for you for 30 days so nobody else can take it.
+
 **16 December — A darker 8hues, and a new logo.** Backgrounds and the map now sit close to black, so your colour, pins and messages stand out, and the new mark puts eight people in the shadows around the 8, each holding one of its hues. Installed the app? The new icon appears after the app updates; on iPhone, remove and re-add it to your home screen to see it.
 
 **14 December — If you have Plus for life, your Plus card now says so, with no end date and nothing to pay.**
