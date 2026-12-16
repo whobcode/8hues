@@ -6,6 +6,10 @@ Every change members can see, newest first. Dates are when it went live.
 
 ## December 2026
 
+**16 December — Faces are covered automatically.** When you post a photo, 8hues finds the faces on your own phone and covers them with your emoji before it uploads. You see it first and can tap to cover anything it missed. On your profile you can choose to show your face on a photo.
+
+**16 December — Send photos in any chat.** Faces in chat photos stay covered until you've both sealed the chat, show while it's sealed, and are covered again the moment either of you unseals.
+
 **16 December — Disappearing messages.** Set any chat to clear itself after 24 hours or 7 days with the timer at the top of the chat. Either of you can change it, both of you see when it changes, and the messages and photos are deleted from our servers, not just hidden.
 
 **16 December — Chats are harder to leak.** Photos in a chat stay blurred until you tap them, your @name is faintly watermarked across chats and full-screen photos so a screenshot shows who took it, chat text and photos can't be copied or saved, and 8hues blurs itself whenever you switch away from it.
