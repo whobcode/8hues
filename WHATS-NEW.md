@@ -6,6 +6,8 @@ Every change members can see, newest first. Dates are when it went live.
 
 ## December 2026
 
+**16 December — A darker 8hues, and a new logo.** Backgrounds and the map now sit close to black, so your colour, pins and messages stand out, and the new mark puts eight people in the shadows around the 8, each holding one of its hues. Installed the app? The new icon appears after the app updates; on iPhone, remove and re-add it to your home screen to see it.
+
 **14 December — If you have Plus for life, your Plus card now says so, with no end date and nothing to pay.**
 
 ---
