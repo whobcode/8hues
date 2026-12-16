@@ -6,6 +6,8 @@ Every change members can see, newest first. Dates are when it went live.
 
 ## December 2026
 
+**16 December — Chats are harder to leak.** Photos in a chat stay blurred until you tap them, your @name is faintly watermarked across chats and full-screen photos so a screenshot shows who took it, chat text and photos can't be copied or saved, and 8hues blurs itself whenever you switch away from it.
+
 **16 December — The 8hues Pact.** Joining 8hues now means sealing a pact that binds both ways: you keep what you see here to yourself, and we promise never to sell your data, always blur your location, and keep your photos away from anyone signed out. Press and hold the seal to agree. Members who joined earlier will be asked to seal it once.
 
 **16 December — Keep it between us.** You and the person you're chatting with can seal your conversation. Photos open once you've both sealed it, and either of you can unseal it at any time.
