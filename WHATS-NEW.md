@@ -6,6 +6,8 @@ Every change members can see, newest first. Dates are when it went live.
 
 ## December 2026
 
+**16 December — Disappearing messages.** Set any chat to clear itself after 24 hours or 7 days with the timer at the top of the chat. Either of you can change it, both of you see when it changes, and the messages and photos are deleted from our servers, not just hidden.
+
 **16 December — Chats are harder to leak.** Photos in a chat stay blurred until you tap them, your @name is faintly watermarked across chats and full-screen photos so a screenshot shows who took it, chat text and photos can't be copied or saved, and 8hues blurs itself whenever you switch away from it.
 
 **16 December — The 8hues Pact.** Joining 8hues now means sealing a pact that binds both ways: you keep what you see here to yourself, and we promise never to sell your data, always blur your location, and keep your photos away from anyone signed out. Press and hold the seal to agree. Members who joined earlier will be asked to seal it once.
