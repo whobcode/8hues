@@ -6,6 +6,10 @@ Every change members can see, newest first. Dates are when it went live.
 
 ## December 2026
 
+**16 December — The 8hues Pact.** Joining 8hues now means sealing a pact that binds both ways: you keep what you see here to yourself, and we promise never to sell your data, always blur your location, and keep your photos away from anyone signed out. Press and hold the seal to agree. Members who joined earlier will be asked to seal it once.
+
+**16 December — Keep it between us.** You and the person you're chatting with can seal your conversation. Photos open once you've both sealed it, and either of you can unseal it at any time.
+
 **16 December — Your own link.** Your profile now lives at 8hues.com/@yourname, and "Copy my link" on your profile shares it. Only members can open it, and only 8hues Plus members see past your name, so it's safe to put anywhere. If you change your username, your old name is kept for you for 30 days so nobody else can take it.
 
 **16 December — A darker 8hues, and a new logo.** Backgrounds and the map now sit close to black, so your colour, pins and messages stand out, and the new mark puts eight people in the shadows around the 8, each holding one of its hues. Installed the app? The new icon appears after the app updates; on iPhone, remove and re-add it to your home screen to see it.
