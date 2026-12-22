@@ -6,6 +6,8 @@ Every change members can see, newest first. Dates are when it went live.
 
 ## December 2026
 
+**22 December — Your private details stay private.** Exact size and kinks now show only to someone you've both sealed a chat with, and guests no longer see your badge. There's a new "Into" list on your profile for the interests you want everyone to see.
+
 **22 December — Reporting an anonymous review now works properly.** Our moderators see who wrote it so they can act; everyone else, including you, still doesn't.
 
 **22 December — Reviews are for members only.** You need to be signed in to read them, and you'll see up to three on each profile, or all of them with Plus. You always see every review about you.
