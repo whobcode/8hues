@@ -6,6 +6,8 @@ Every change members can see, newest first. Dates are when it went live.
 
 ## December 2026
 
+**22 December — Reviews are for members only.** You need to be signed in to read them, and you'll see up to three on each profile, or all of them with Plus. You always see every review about you.
+
 **16 December — Faces are covered automatically.** When you post a photo, 8hues finds the faces on your own phone and covers them with your emoji before it uploads. You see it first and can tap to cover anything it missed. On your profile you can choose to show your face on a photo.
 
 **16 December — Send photos in any chat.** Faces in chat photos stay covered until you've both sealed the chat, show while it's sealed, and are covered again the moment either of you unseals.
