@@ -6,6 +6,8 @@ Every change members can see, newest first. Dates are when it went live.
 
 ## December 2026
 
+**23 December — Hosting stays local.** When you put a host pin on the map, only members in your area are sent it, and never anyone you've blocked or who has blocked you.
+
 **22 December — Public photos are going nudity-free.** Profile photos, public chat and places keep it to shirtless and underwear; private chats are yours.
 
 **22 December — Your private details stay private.** Exact size and kinks now show only to someone you've both sealed a chat with, and guests no longer see your badge. There's a new "Into" list on your profile for the interests you want everyone to see.
