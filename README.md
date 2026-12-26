@@ -17,8 +17,8 @@ installs to your home screen if you want it there.
 **A live map.** See who's nearby, right now. Tap anyone to open their profile,
 send a message, or star them for later.
 
-**Privacy you set yourself.** Your exact location is never what other people
-see. You choose how big an area you could be anywhere in, and you can go
+**Privacy you set yourself.** Your exact location stays hidden unless you
+choose to host. You choose how big an area you could be anywhere in, and you can go
 incognito whenever you want to look without being seen.
 
 **Move your pin, free.** Travel mode lets you type any address and browse that
@@ -59,8 +59,8 @@ ends unless you buy another.
 ## Your privacy
 
 - **Where you are.** Others see you somewhere inside a circle you size
-  yourself, never your exact spot, and never closer than half the distance you
-  choose. Your own pin is the only true one, and only you see it.
+  yourself, never closer than half the distance you choose. The one exception is
+  hosting, which shows members in the area your exact spot until it ends.
 - **Safety mode** (Settings → Location privacy) goes further: you only ever
   show up somewhere within about 13 miles, your dot stays put while you move
   around the same area, nobody sees how far away you are, guests can't see you,
