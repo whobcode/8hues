@@ -52,9 +52,7 @@ travel mode, and all eight colour schemes.
 - Video rooms
 
 Plus is a month at a time, and there's no subscription to cancel — it simply
-ends unless you buy another. **New Plus purchases are paused at the moment.**
-Anything you already have keeps working until the day it runs out, and you can
-leave your address in the app to be told when Plus is back.
+ends unless you buy another.
 
 ---
 
