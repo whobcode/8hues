@@ -6,6 +6,8 @@ Every change members can see, newest first. Dates are when it went live.
 
 ## December 2026
 
+**26 December — The Pact and the privacy policy now spell out hosting.** Your location is blurred unless you choose to host; hosting shows members in the area your exact spot until it ends. Because the Pact's wording changed, you'll be asked to seal it again.
+
 **26 December — Muting covers your host pin.** Anyone you've muted no longer sees it on the map.
 
 **23 December — Seen by who you choose.** A clearer front page about what 8hues keeps private, including the one time your exact spot shows: when you choose to host.
