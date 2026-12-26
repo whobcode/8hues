@@ -6,6 +6,8 @@ Every change members can see, newest first. Dates are when it went live.
 
 ## December 2026
 
+**26 December — Muting covers your host pin.** Anyone you've muted no longer sees it on the map.
+
 **23 December — Seen by who you choose.** A clearer front page about what 8hues keeps private, including the one time your exact spot shows: when you choose to host.
 
 **23 December — Hosting stays local.** When you put a host pin on the map, only members in your area are sent it, and never anyone you've blocked or who has blocked you.
