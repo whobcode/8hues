@@ -6,6 +6,10 @@ Every change members can see, newest first. Dates are when it went live.
 
 ## December 2026
 
+**29 December — Know when someone replies.** After you send a message, 8hues offers to turn on notifications.
+
+**29 December — An email when a message is waiting, if your notifications are off.** Once a day at most, never who or what, and you can turn it off in Settings.
+
 **26 December — New badges.** Yours now comes from your interests and how you join in, never your ethnicity. You choose whether private details or messaging patterns count, and Inner details in Extra explains every point.
 
 **26 December — Hide your badge with Plus.** Others see 🌿 instead.
