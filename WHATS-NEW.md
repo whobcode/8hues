@@ -4,6 +4,12 @@ Every change members can see, newest first. Dates are when it went live.
 
 ---
 
+## January 2027
+
+**1 January — 8hues is on Telegram.** Follow the channel, and connect your account through our bot to hear when our private group opens. Other members can't see that you're connected, and you can disconnect in Settings.
+
+---
+
 ## December 2026
 
 **29 December — Know when someone replies.** After you send a message, 8hues offers to turn on notifications.
